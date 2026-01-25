@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #dde7f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  width: 320px;
+}
+
+#sentence {
+  font-size: 18px;
+  margin: 20px 0;
+}
